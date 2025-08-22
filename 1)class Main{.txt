@@ -1,0 +1,59 @@
+1)class Main{
+    public static void main(String[] args){
+        String str="Shiva Teja";
+        String[] words=str.split(" ");
+        for(String w:words){
+            System.out.println(w);
+        }
+    }
+}
+
+2)class Main{
+    public static void main(String[] args){
+        String str="madam";
+        String rev="";
+        for(int i=str.length()-1;i>=0;i--){
+            rev=rev+str.charAt(i);
+        }
+        System.out.println("Reversed String: "+rev);
+        if(str.equals(rev)){
+            System.out.println(str+" is a Palindrome");
+        }else{
+            System.out.println(str+" is not a Palindrome");
+        }
+    }
+}
+
+3)class Main{
+    public static void main(String[] args){
+        int num=65;
+        char ch=(char)num;
+        System.out.println("Integer to Character: "+ch);
+        char c='9';
+        float f=(float)(c-'0');
+        System.out.println("Character to Float: "+f);
+    }
+}
+
+4)class Main{
+    public static void main(String[] args){
+        String base="Teja";
+        String insert="18";
+        String start=insert+" "+base;
+        System.out.println("At Start: "+start);
+        String end=base+" "+insert;
+        System.out.println("At End: "+end);
+        String mid=base.substring(0, 2)+insert+base.substring(2);
+        System.out.println("In Middle: "+mid);
+    }
+}
+
+5)class Main{
+    public static void main(String[] args){
+        String name="vk";
+        int age=21;
+        double salary=450000.5678;
+        String formatted=String.format("Name:%s | Age:%d | Salary:%f",name,age,salary);
+        System.out.println(formatted);
+    }
+}
